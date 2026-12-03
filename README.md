@@ -30,6 +30,9 @@ https://github.com/Arianvba24/budget-generator/tree/master
 -Construction Sites
 https://github.com/Arianvba24/Construction-Sites/tree/main
 
+-Retailing Trucks
+https://github.com/Arianvba24/trucks-app/tree/main
+
 ## Data analysis
 -Data analysis of Airbnb Madrid rentings 2021-Abril 2022
 https://github.com/Arianvba24/Data-analysis-of-Airbnb-Madrid-rentings-2021-Abril-2022
